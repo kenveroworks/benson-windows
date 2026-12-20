@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon.png" width="96" height="96" alt="Benson app icon" />
+  <img src="https://raw.githubusercontent.com/kenveroworks/benson/main/docs/icon.png" width="96" height="96" alt="Benson app icon" />
 </p>
 
 <h1 align="center">Benson for Windows has moved</h1>
